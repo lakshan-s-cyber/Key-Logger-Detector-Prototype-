@@ -5,7 +5,7 @@ Keylogger Detection Scanner
 Scans running processes, startup programs, and network connections
 for suspicious activity commonly associated with keyloggers.
 
-Author: [Your Name]
+Author: Lakzan
 Project: Ethical Cybersecurity - Detection Tool
 """
 
